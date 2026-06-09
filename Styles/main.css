@@ -1,0 +1,22 @@
+nav ul {
+    background-color: #b5b1ec;
+    list-style-type: none;
+}
+
+nav ul li:hover {
+    background-color: #a3b6eb;
+}
+
+nav ul li a {
+    text-decoration: none;
+    font-weight: bold;
+    color: black;
+}
+    
+table tbody tr:nth-child(even) {
+    background-color: #c694e7;
+}
+
+.bordered-image {
+    border: 3px solid #8a63a3;
+}
